@@ -1,0 +1,18 @@
+2026-07-01T05:04:09 [INFO] ============================================================
+2026-07-01T05:04:09 [INFO] MLOps Batch Job Starting
+2026-07-01T05:04:09 [INFO] Input: data.csv | Config: config.yaml | Output: metrics.json | Log: run.log
+2026-07-01T05:04:09 [INFO] ============================================================
+2026-07-01T05:04:09 [INFO] Step 1: Loading and validating config...
+2026-07-01T05:04:09 [INFO] Config loaded and validated: seed=42, window=5, version=v1
+2026-07-01T05:04:09 [INFO] Random seed set: 42
+2026-07-01T05:04:09 [INFO] Step 2: Loading and validating dataset...
+2026-07-01T05:04:09 [INFO] Dataset loaded: 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-07-01T05:04:09 [INFO] Step 3: Computing rolling mean with window=5...
+2026-07-01T05:04:09 [INFO] Rolling mean computed with window=5. First 4 rows have NaN (excluded from signal).
+2026-07-01T05:04:09 [INFO] Step 4: Generating binary signal (close > rolling_mean)...
+2026-07-01T05:04:09 [INFO] Signal generated: 5002 rows with signal=1 out of 10000 total rows.
+2026-07-01T05:04:09 [INFO] Step 5: Computing metrics...
+2026-07-01T05:04:09 [INFO] Metrics: rows_processed=10000, signal_rate=0.5002, latency_ms=19ms
+2026-07-01T05:04:09 [INFO] ============================================================
+2026-07-01T05:04:09 [INFO] Job completed successfully.
+2026-07-01T05:04:09 [INFO] ============================================================
